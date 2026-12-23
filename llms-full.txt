@@ -276,3 +276,19 @@ Hiring well is only the first step. Our onboarding service designs your onboardi
 ### How do we start?
 
 With a consultation. Book a consultation at a time that suits you, or call +234 803 201 8955.
+
+## Submit your CV (https://orsarothadvisory.com/submit-your-cv/)
+
+Send your CV to Orsaroth Advisory, an HR advisory firm in Lekki, Lagos, and join the candidate database its recruitment draws on, across industries and levels.
+
+### What happens to my CV after I send it?
+
+It joins our candidate database. We draw on the database when we recruit for our clients, so if a role we are recruiting for matches your experience, we may contact you. Sending your CV isn’t an application for a particular job.
+
+### How long do you keep my CV, and where?
+
+We keep it for 24 months from the day you send it, unless you ask us to delete it sooner. It is stored securely by our database provider, Supabase, on servers in Ireland (European Union), outside Nigeria.
+
+### How do I see, correct or delete my details?
+
+Email info@orsarothadvisory.com from the address you used, and tell us whether you would like a copy of your details, a correction or deletion.
