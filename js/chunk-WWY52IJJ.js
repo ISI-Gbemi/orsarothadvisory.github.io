@@ -1,0 +1,1 @@
+var e=matchMedia("(prefers-reduced-motion: reduce)").matches,o=null;try{o=localStorage.getItem("orsaroth-motion")}catch{}var n={paused:o?o==="off":e};function c(t){n.paused=t;try{localStorage.setItem("orsaroth-motion",t?"off":"on")}catch{}document.dispatchEvent(new CustomEvent("motion:change"))}export{e as a,n as b,c};
