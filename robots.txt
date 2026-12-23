@@ -1,0 +1,14 @@
+# robots.txt for orsarothadvisory.com
+# Every page is open to every crawler: search engines, and the AI search and answer tools that cite and link to
+# websites (OpenAI OAI-SearchBot and ChatGPT-User, PerplexityBot, Anthropic Claude-SearchBot and Claude-User,
+# Bingbot for Copilot, Googlebot for AI Overviews). The training crawlers (GPTBot, ClaudeBot, Google-Extended,
+# CCBot and others) are allowed too: the firm wants to be known and cited. To keep a training crawler out without
+# leaving AI search, add for example:
+#   User-agent: GPTBot
+#   Disallow: /
+# (README: "Search engines and AI answers (SEO)".)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://orsarothadvisory.com/sitemap.xml
